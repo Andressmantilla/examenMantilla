@@ -1,0 +1,61 @@
+body{
+    background: rgb(72, 100, 99);
+    text-align: center;
+}
+
+header{
+    
+    color: rgb(3, 3, 3);
+    padding: 15px;
+    border-radius: 5px;
+    display: flex;
+   align-items: center;
+}
+
+#caja3{
+background: rgb(207, 203, 203);
+   width: 80%;
+   margin-inline: auto;
+}
+
+#caja1{align-items: center;
+   text-align: start;
+}
+
+#caja2{
+
+    margin-inline: auto;
+    align-items: center;
+   text-align:center;
+   color: rgb(8, 8, 70);
+   
+}
+
+#caja4{
+   
+     display: flex;
+    color: rgb(0, 0, 0);
+    padding: 30px;
+    gap: 10%;
+    margin-inline:auto;
+    text-align:start;
+      margin-inline: auto;
+    align-items: center;
+  
+}
+
+
+
+nav,a{
+    text-decoration: none;
+    padding: 25px;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    margin-inline: auto;
+}
+img{
+    
+    height: 200px;
+    width: 200px;
+    padding: 10px;
+}
